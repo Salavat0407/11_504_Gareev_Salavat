@@ -1,0 +1,36 @@
+<%@ page contentType="text/html; charset=UTF-8"
+         pageEncoding="UTF-8" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+
+<c:set var="pageTitle" value="Вход — StudentCareer"/>
+
+<%@ include file="/WEB-INF/views/common/header.jspf" %>
+<h1>Вход в аккаунт</h1>
+
+<p>
+    <c:out value="${requestScope.errorMessage}"/>
+</p>
+
+<form action="${pageContext.request.contextPath}/signIn"
+      method="post">
+
+    <p>
+        <label for="email">Email</label>
+        <input id="email"
+               name="email"
+               type="email"
+               maxlength="255"
+               required>
+    </p>
+
+    <p>
+        <label for="password">Пароль</label>
+        <input id="password"
+               name="password"
+               type="password"
+               required>
+    </p>
+
+    <button type="submit">Войти</button>
+</form>
+<%@ include file="/WEB-INF/views/common/footer.jspf" %>
