@@ -1,0 +1,83 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 15px;
+    -fx-background-color: #edf2f2;
+    -fx-focus-color: #138575;
+    -fx-faint-focus-color: transparent;
+}
+.label { -fx-text-fill: #193444; }
+.h1 { -fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #142937; }
+.cover, .header { -fx-background-color: #142937; }
+.wordmark, .brand {
+    -fx-font-family: "Segoe UI Black";
+    -fx-font-weight: bold;
+    -fx-font-size: 46px;
+    -fx-text-fill: #fff3d4;
+}
+.subtitle { -fx-font-size: 17px; -fx-text-fill: #b6d6d3; }
+.login { -fx-background-color: #ffffff; -fx-padding: 18 32; }
+.header { -fx-padding: 10 24; }
+.header .label { -fx-text-fill: #dbebed; }
+.header .brand { -fx-font-size: 21px; -fx-text-fill: #f5bf60; }
+.sheet, .sidebar {
+    -fx-background-color: #ffffff;
+    -fx-padding: 22 32;
+    -fx-background-radius: 14;
+}
+.sidebar { -fx-padding: 12 20; -fx-background-radius: 0; }
+.row {
+    -fx-alignment: center-left;
+    -fx-background-color: #f0f5f5;
+    -fx-background-radius: 6;
+    -fx-padding: 7 12;
+}
+.emphasis, .ready { -fx-font-weight: bold; }
+.ready { -fx-text-fill: #087361; }
+.muted { -fx-text-fill: #556e79; }
+.countdown {
+    -fx-text-fill: #654418;
+    -fx-font-weight: bold;
+    -fx-background-color: #ffedc9;
+    -fx-background-radius: 7;
+    -fx-padding: 5 12;
+}
+.feedback, .notice { -fx-text-fill: #a33832; }
+.notice { -fx-background-color: #ffebe5; -fx-padding: 6 22; }
+.text-field.form-control, .text-area.form-control {
+    -fx-background-color: white;
+    -fx-border-color: #bdcdd2;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-padding: 9 12;
+    -fx-font-size: 15px;
+    -fx-text-fill: #142937;
+    -fx-prompt-text-fill: #72838c;
+}
+.form-control:focused { -fx-border-color: #138575; }
+.text-area .content { -fx-background-color: white; }
+.button.btn {
+    -fx-background-radius: 7;
+    -fx-border-width: 0;
+    -fx-padding: 10 19;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-text-fill: white;
+}
+.btn.btn-success { -fx-background-color: #087968; }
+.btn.btn-success:hover { -fx-background-color: #08695b; }
+.btn.btn-primary { -fx-background-color: #1c425c; }
+.btn.btn-primary:hover { -fx-background-color: #112e42; }
+.btn.leave { -fx-background-color: #2b4759; -fx-padding: 6 16; }
+.btn.leave:hover { -fx-background-color: #496777; }
+.button.player, .btn.candidate {
+    -fx-background-color: #e4efef;
+    -fx-text-fill: #173d4c;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.button.player { -fx-padding: 4 9; -fx-font-size: 14px; }
+.button.player:disabled { -fx-background-color: transparent; -fx-opacity: 0.8; }
+.button.player:hover, .btn.candidate:hover { -fx-background-color: #c9e8e2; }
+.button.chosen, .button.chosen:hover { -fx-background-color: #f5bf60; -fx-text-fill: #142937; }
+.button:focused { -fx-effect: dropshadow(gaussian, #139a8a, 5, 0.25, 0, 0); }
